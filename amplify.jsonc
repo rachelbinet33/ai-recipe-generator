@@ -1,0 +1,12 @@
+{
+  "name": "ai-recipe-generator",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx --yes @aws-amplifygen3/adapter-nodejs@1.0.1 build --entrypoint server/index.mjs --route /api --static-dir dist",
+    "output_directory": ".amplify"
+  }
+}
